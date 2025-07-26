@@ -5,7 +5,7 @@
 <p align="center">
   <img src="https://media.giphy.com/media/26tn33aiTi1jkl6H6/giphy.gif" alt="Web Developer Desk Animation" width="400"/>
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding at Night Animation" width="400"/>
-  <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" alt="Productive Coding Animation" width="400"/>
+  <!-- <img src="https://media.giphy.com/media/LmNwrBhejkK9EFP504/giphy.gif" alt="Productive Coding Animation" width="400"/> -->
 </p>
 
 
